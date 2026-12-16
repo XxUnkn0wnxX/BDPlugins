@@ -2,3 +2,8 @@
 tmp/
 AGENTS.md
 .venv/
+/.graphify/
+.DS_Store
+._*
+.AppleDouble
+__MACOSX/
