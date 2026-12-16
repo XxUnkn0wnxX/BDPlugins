@@ -46,4 +46,6 @@ Reviewed through Equicord Experiments commit [`8e2b03020`](https://github.com/Eq
 
 Reviewed through Equicord Experiments commit [6d71af655](https://github.com/Equicord/Equicord/commit/6d71af65563427257b1856b8845f8890118f5d6b) on 2026-12-06, with `main` at [d4c6a3be8](https://github.com/Equicord/Equicord/commit/d4c6a3be8a2b40db5ff4342148aaa5912efce903). Since the previous review, Equicord has relocated the `Margins` import ([c0d125e75](https://github.com/Equicord/Equicord/commit/c0d125e75fc2356b42a2613d203a494fafdcf0f4)) and removed `persistKey` from the ExperimentStore type declaration ([c96c1b4fb](https://github.com/Equicord/Equicord/commit/c96c1b4fb891826c9f40b62eadddf2f7593f666f)). Neither change affects our BetterDiscord-native implementation. No adaptation is needed. This was a source comparison; live Discord validation remains pending.
 
+Reviewed Equicord `main` through [7b12be620](https://github.com/Equicord/Equicord/commit/7b12be6202736ac74409e108c7073fb642f818d3) on 2026-12-16. None of the 70 commits since the previous review changed Experiments, which remains at [6d71af655](https://github.com/Equicord/Equicord/commit/6d71af65563427257b1856b8845f8890118f5d6b). Equicord’s Webpack and settings loader changes require no adaptation in our BetterDiscord plugin. This review covered source only. Live Discord validation remains pending.
+
 </details>
